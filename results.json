@@ -1,0 +1,41 @@
+{
+  "0": {
+    "vocabulary": 256,
+    "domains": {
+      "same_domain": {
+        "utf8_bytes": 1340,
+        "tokens": 1340
+      },
+      "shifted_domain": {
+        "utf8_bytes": 81,
+        "tokens": 81
+      }
+    }
+  },
+  "16": {
+    "vocabulary": 272,
+    "domains": {
+      "same_domain": {
+        "utf8_bytes": 1340,
+        "tokens": 860
+      },
+      "shifted_domain": {
+        "utf8_bytes": 81,
+        "tokens": 79
+      }
+    }
+  },
+  "48": {
+    "vocabulary": 304,
+    "domains": {
+      "same_domain": {
+        "utf8_bytes": 1340,
+        "tokens": 220
+      },
+      "shifted_domain": {
+        "utf8_bytes": 81,
+        "tokens": 79
+      }
+    }
+  }
+}
